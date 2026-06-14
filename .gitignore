@@ -1,21 +1,22 @@
 ###############################################################################
 # TI Code Composer Studio (CCS)
 ###############################################################################
-# ===== CCS / Theia =====
+
+# --- CCS / Theia workspace ---
 workspace_ccstheia/
 .ccs/
 .theia/
 .settings/
 .clangd
-
-# --- CCS workspace & user-specific ---
 .metadata/
 *.settings/
 *.launch
 
-# --- CCS project generated ---
+# --- CCS project files (IDE / user-specific) ---
+.ccsproject
 *.cproject
 *.cdtbuild
+*.project
 
 # --- Build output directories ---
 Debug/
@@ -30,6 +31,9 @@ release/
 *.elf
 *.bin
 *.log
+*.obj
+*.o
+*_linkInfo.xml
 
 # --- Dependency / temp files ---
 *.d
@@ -37,6 +41,12 @@ release/
 *.tmp
 *.bak
 *.swp
+
+# --- CCS auto-generated makefiles (inside build dirs) ---
+**/subdir_rules.mk
+**/subdir_vars.mk
+**/sources.mk
+**/makefile
 
 ###############################################################################
 # OS specific
@@ -66,7 +76,3 @@ desktop.ini
 # SysConfig / RTOS auto-generated (optional)
 # syscfg/
 # *.cfg
-
-###############################################################################
-# End of file
-###############################################################################

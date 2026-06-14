@@ -52,20 +52,21 @@ extern "C"
 {
 #endif
 
-#include "stdint.h"
-
+//
+// Use unsigned int (not uint16_t) so declarations match f28002x_device.h when
+// legacy headers and DriverLib are included in the same translation unit.
 //
 // External reference to the interrupt flag register (IFR) register
 //
 #ifndef __TMS320C28XX_CLA__
-extern __cregister volatile uint16_t IFR;
+extern __cregister volatile unsigned int IFR;
 #endif
 
 //
 // External reference to the interrupt enable register (IER) register
 //
 #ifndef __TMS320C28XX_CLA__
-extern __cregister volatile uint16_t IER;
+extern __cregister volatile unsigned int IER;
 #endif
 
 //

@@ -59,8 +59,7 @@ void Can_dspHardwareInit(Pair *pair){
 
     CAN_initModule(CANA_BASE);
 
-    CAN_setBitRate(CANA_BASE, DEVICE_SYSCLK_FREQ, 500000, 20);
-//    CAN_setBitRate(CANA_BASE, DEVICE_SYSCLK_FREQ, 250000, 20);
+    CAN_setBitRate(CANA_BASE, DEVICE_SYSCLK_FREQ, 250000, 20);
 
     //
     // Enable interrupts on the CAN A peripheral.

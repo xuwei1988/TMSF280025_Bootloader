@@ -354,12 +354,13 @@ extern "C"
 #include <stddef.h>
 
 #ifndef CMDTOOL
-extern uint16_t RamfuncsLoadStart;
-extern uint16_t RamfuncsLoadEnd;
-extern uint16_t RamfuncsLoadSize;
-extern uint16_t RamfuncsRunStart;
-extern uint16_t RamfuncsRunEnd;
-extern uint16_t RamfuncsRunSize;
+/* unsigned int matches Uint16 in f28002x_globalprototypes.h for strict TI C */
+extern unsigned int RamfuncsLoadStart;
+extern unsigned int RamfuncsLoadEnd;
+extern unsigned int RamfuncsLoadSize;
+extern unsigned int RamfuncsRunStart;
+extern unsigned int RamfuncsRunEnd;
+extern unsigned int RamfuncsRunSize;
 #endif
 
 #endif
